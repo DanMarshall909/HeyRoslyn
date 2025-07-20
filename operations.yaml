@@ -1,0 +1,14 @@
+operations:
+  - type: delete-method
+    target: Subtract
+    className: Calculator
+  - type: insert-method
+    className: Calculator
+    content: |
+      public int Divide(int a, int b)
+      {
+          if (b == 0) throw new DivideByZeroException();
+          return a / b;
+      }
+  - type: delete-class
+    target: StringHelper
